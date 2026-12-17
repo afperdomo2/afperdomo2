@@ -15,7 +15,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.afperdomo.cloud-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.afperdomo.cloud/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.alvarado0925.workers.dev-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.alvarado0925.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-afperdomo2-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afperdomo2)
 [![GitHub](https://img.shields.io/badge/GitHub-afperdomo2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/afperdomo2)
 
@@ -124,7 +124,7 @@
 | 🎥 **[Platzi Cinema Mode](https://github.com/afperdomo2/platzi-cinema-chrome-extension)** | Published Chrome Web Store extension that turns the Platzi player into cinema mode | `JavaScript` `CSS` `Chrome Extensions` |
 | 💸 **Parti Gasto** | Shared expenses with a settlement algorithm that minimizes transfers | `Flutter` `Riverpod` `SQLite` `GoRouter` |
 
-> 🔒 Projects **without a link** are private codebases; screenshots and technical details are available at **[portfolio.afperdomo.cloud](https://portfolio.afperdomo.cloud/)**.
+> 🔒 Projects **without a link** are private codebases; screenshots and technical details are available at **[portfolio.alvarado0925.workers.dev](https://portfolio.alvarado0925.workers.dev/)**.
 
 ## 💼 Experience
 
@@ -175,7 +175,7 @@ Want to work together or talk about architecture, Go or agentic AI?
 The best way to reach me is **LinkedIn** — I usually reply fast there.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-afperdomo2-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afperdomo2)
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.afperdomo.cloud-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.afperdomo.cloud/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.alvarado0925.workers.dev-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.alvarado0925.workers.dev/)
 
 <div align="center">
 

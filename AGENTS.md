@@ -52,7 +52,7 @@ gh api -X POST /markdown -f mode=gfm -f context=afperdomo2/afperdomo2 -f text="$
 
 ## Datos de la cuenta
 
-- **El email personal es privado.** No debe aparecer en los READMEs ni en enlaces `mailto:` (ya está expuesto en el historial antiguo de commits). Contacto = LinkedIn (`https://www.linkedin.com/in/afperdomo2`) + portafolio (`https://portfolio.afperdomo.cloud/`).
+- **El email personal es privado.** No debe aparecer en los READMEs ni en enlaces `mailto:` (ya está expuesto en el historial antiguo de commits). Contacto = LinkedIn (`https://www.linkedin.com/in/afperdomo2`) + portafolio (`https://portfolio.alvarado0925.workers.dev/`).
 - Los commits usan `6942422+afperdomo2@users.noreply.github.com` (ya configurado en el git local); no lo cambies a un correo personal.
 - **Los repos privados dan 404 a los visitantes.** Verifica siempre antes de enlazar un repo:
   `gh api repos/afperdomo2/<repo> --jq .private`

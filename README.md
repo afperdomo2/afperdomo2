@@ -15,7 +15,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.afperdomo.cloud-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.afperdomo.cloud/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.alvarado0925.workers.dev-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.alvarado0925.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-afperdomo2-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afperdomo2)
 [![GitHub](https://img.shields.io/badge/GitHub-afperdomo2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/afperdomo2)
 
@@ -124,7 +124,7 @@
 | 🎥 **[Platzi Cinema Mode](https://github.com/afperdomo2/platzi-cinema-chrome-extension)** | Extensión publicada en Chrome Web Store que convierte el reproductor de Platzi en modo cine | `JavaScript` `CSS` `Chrome Extensions` |
 | 💸 **Parti Gasto** | Gastos compartidos con algoritmo de liquidación que minimiza transferencias | `Flutter` `Riverpod` `SQLite` `GoRouter` |
 
-> 🔒 Los proyectos **sin enlace** son de código privado; capturas y detalle técnico están en **[portfolio.afperdomo.cloud](https://portfolio.afperdomo.cloud/)**.
+> 🔒 Los proyectos **sin enlace** son de código privado; capturas y detalle técnico están en **[portfolio.alvarado0925.workers.dev](https://portfolio.alvarado0925.workers.dev/)**.
 
 ## 💼 Experiencia
 
@@ -175,7 +175,7 @@
 La mejor forma de contactarme es por **LinkedIn** — respondo rápido por ahí.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-afperdomo2-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afperdomo2)
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.afperdomo.cloud-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.afperdomo.cloud/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.alvarado0925.workers.dev-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.alvarado0925.workers.dev/)
 
 <div align="center">
 
