@@ -38,71 +38,92 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,java,spring,nodejs,nestjs,ts,js,vue,nuxt,react,nextjs,angular,flutter,dart,rust,php,laravel,python,postgres,mysql,mongodb,redis,elasticsearch,docker,kubernetes,nginx,aws,terraform,githubactions,linux,electron,tauri,supabase,prisma,graphql,kafka&theme=dark">
-  <img src="https://skillicons.dev/icons?i=go,java,spring,nodejs,nestjs,ts,js,vue,nuxt,react,nextjs,angular,flutter,dart,rust,php,laravel,python,postgres,mysql,mongodb,redis,elasticsearch,docker,kubernetes,nginx,aws,terraform,githubactions,linux,electron,tauri,supabase,prisma,graphql,kafka&theme=light" alt="Go, Java, Spring, Node.js, NestJS, TypeScript, JavaScript, Vue, Nuxt, React, Next.js, Angular, Flutter, Dart, Rust, PHP, Laravel, Python, PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Docker, Kubernetes, Nginx, AWS, Terraform, GitHub Actions, Linux, Electron, Tauri, Supabase, Prisma, GraphQL, Kafka" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,java,spring,gradle,nodejs,nestjs,ts,js,vue,nuxt,react,nextjs,angular,flutter,dart,rust,php,laravel,python,postgres,mysql,mongodb,redis,elasticsearch,docker,prometheus,grafana,kubernetes,nginx,aws,terraform,githubactions,linux,electron,tauri,supabase,prisma,graphql,kafka&theme=dark">
+  <img src="https://skillicons.dev/icons?i=go,java,spring,gradle,nodejs,nestjs,ts,js,vue,nuxt,react,nextjs,angular,flutter,dart,rust,php,laravel,python,postgres,mysql,mongodb,redis,elasticsearch,docker,prometheus,grafana,kubernetes,nginx,aws,terraform,githubactions,linux,electron,tauri,supabase,prisma,graphql,kafka&theme=light" alt="Go, Java, Spring, Gradle, Node.js, NestJS, TypeScript, JavaScript, Vue, Nuxt, React, Next.js, Angular, Flutter, Dart, Rust, PHP, Laravel, Python, PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, Docker, Prometheus, Grafana, Kubernetes, Nginx, AWS, Terraform, GitHub Actions, Linux, Electron, Tauri, Supabase, Prisma, GraphQL, Kafka" />
 </picture>
 
 </div>
 
-<div align="center">
+### Backend
 
-<details>
-<summary><b>Backend</b></summary>
-<br/>
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Java 25 + Spring Boot](https://img.shields.io/badge/Java%2025-Spring%20Boot-6DB33F?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=ED8B00)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-444444?style=for-the-badge&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-374151?style=for-the-badge&logo=fastify&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-444444?style=for-the-badge&logo=rust&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
 
-`Go` · `Java 25 + Spring Boot` · `NestJS` · `Express` · `Fastify` · `Laravel` · `FastAPI` · `Rust`
+### Frontend
 
-</details>
+![Vue 3](https://img.shields.io/badge/Vue%203-41B883?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00A86B?style=for-the-badge&logo=nuxt&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-374151?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PrimeVue](https://img.shields.io/badge/PrimeVue-059669?style=for-the-badge&logo=primevue&logoColor=white)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
+![Quasar](https://img.shields.io/badge/Quasar-374151?style=for-the-badge&logo=quasar&logoColor=white)
 
-<details>
-<summary><b>Frontend</b></summary>
-<br/>
+### Móvil y Desktop
 
-`Vue 3` · `Nuxt` · `React` · `Next.js` · `Angular` · `TypeScript` · `Tailwind CSS` · `PrimeVue` · `Vuetify` · `Quasar`
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![React Native (Expo)](https://img.shields.io/badge/React%20Native%20%28Expo%29-374151?style=for-the-badge&logo=expo&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-1F2937?style=for-the-badge&logo=tauri&logoColor=24C8D8)
+![Wails](https://img.shields.io/badge/Wails-DF0000?style=for-the-badge&logo=wails&logoColor=white)
 
-</details>
+### Bases de datos
 
-<details>
-<summary><b>Móvil y Desktop</b></summary>
-<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgM2g4djhIM3pNMTMgM2g4djhoLTh6TTMgMTNoOHY4SDN6TTEzIDEzaDh2OGgtOHoiLz48L3N2Zz4%3D)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white)
 
-`Flutter` · `Dart` · `React Native (Expo)` · `Electron` · `Tauri` · `Wails`
+### APIs y mensajería
 
-</details>
+![REST](https://img.shields.io/badge/REST-0284C7?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMy4yIDMuNCAzLjIgMTQuNiAwIDE4TTEyIDNjLTMuMiAzLjQtMy4yIDE0LjYgMCAxOCIvPjwvc3ZnPg%3D%3D)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjEyIiByPSIyLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjYiIHI9IjIuNiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTgiIHI9IjIuNiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03LjQgMTFsOS4yLTRNNy40IDEzbDkuMiA0IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg%3D%3D)
+![WebSockets](https://img.shields.io/badge/WebSockets-4F46E5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEzIDIgNCAxNGg2bC0xIDggOS0xMmgtNnoiLz48L3N2Zz4%3D)
+![Kafka](https://img.shields.io/badge/Kafka-374151?style=for-the-badge&logo=apachekafka&logoColor=white)
+![JWT / OAuth2](https://img.shields.io/badge/JWT%20%2F%20OAuth2-374151?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-374151?style=for-the-badge&logo=swagger&logoColor=85EA2D)
 
-<details>
-<summary><b>Bases de datos</b></summary>
-<br/>
+### Infraestructura y DevOps
 
-`PostgreSQL` · `MySQL` · `MariaDB` · `SQL Server` · `MongoDB` · `Redis` · `Elasticsearch` · `Prisma`
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTE4LjUgMThIN2E1IDUgMCAwIDEtLjktOS45MkE2LjUgNi41IDAgMCAxIDE4LjcgOS40IDQuMyA0LjMgMCAwIDEgMTguNSAxOHoiLz48L3N2Zz4%3D)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Dokploy](https://img.shields.io/badge/Dokploy-2563EB?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJsNiA2aC00djdIMTBWOEg2eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik00IDE4aDE2djNINHoiLz48L3N2Zz4%3D)
+![Linux](https://img.shields.io/badge/Linux-1F2937?style=for-the-badge&logo=linux&logoColor=FCC624)
 
-</details>
+### IA y productividad
 
-<details>
-<summary><b>APIs y mensajería</b></summary>
-<br/>
-
-`REST` · `GraphQL` · `gRPC` · `WebSockets` · `Kafka` · `JWT / OAuth2` · `Swagger / OpenAPI`
-
-</details>
-
-<details>
-<summary><b>Infraestructura y DevOps</b></summary>
-<br/>
-
-`Docker` · `Docker Compose` · `Kubernetes` · `Nginx` · `GitHub Actions` · `Terraform` · `AWS` · `Dokploy` · `Linux`
-
-</details>
-
-<details>
-<summary><b>IA y productividad</b></summary>
-<br/>
-
-`OpenCode` · `MCP` · `Prompt Engineering` · `Skills para agentes` · `GitHub Copilot` · `Git` · `Scrum / Kanban` · `Jira`
-
-</details>
-
-</div>
+![OpenCode](https://img.shields.io/badge/OpenCode-374151?style=for-the-badge&logo=opencode&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-374151?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwIDJsMS45IDYuMUwxOCAxMGwtNi4xIDEuOUwxMCAxOGwtMS45LTYuMUwyIDEwbDYuMS0xLjl6Ii8%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE4LjUgMmwuOSAyLjZMMjIgNS41bC0yLjYuOS0uOSAyLjYtLjktMi42TDE1IDUuNWwyLjYtLjl6Ii8%2BPC9zdmc%2B)
+![Skills para agentes](https://img.shields.io/badge/Skills%20para%20agentes-0D9488?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuNSA0YTIgMiAwIDEgMSA0IDB2MUgxOGExIDEgMCAwIDEgMSAxdjQuNWgxYTIgMiAwIDEgMSAwIDRoLTFWMTlhMSAxIDAgMCAxLTEgMWgtNC41di0xYTIgMiAwIDEgMC00IDB2MUg1YTEgMSAwIDAgMS0xLTF2LTQuNWgxYTIgMiAwIDEgMCAwLTRINFY2YTEgMSAwIDAgMSAxLTFoNC41eiIvPjwvc3ZnPg%3D%3D)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-374151?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
+![Scrum / Kanban](https://img.shields.io/badge/Scrum%20%2F%20Kanban-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ## 🚀 Proyectos
 
@@ -111,10 +132,10 @@
 | 🎟️ **[Vento App](https://github.com/afperdomo2/vento_app_monorepo)** | Plataforma de tickets con 4 microservicios, **Saga coreografiada con Kafka** y observabilidad end-to-end | `Java 25` `Spring Boot 3.5` `Kafka` `Redis` `Elasticsearch` `Keycloak` `Angular 21` |
 | 🏋️ **GymFlow** | SaaS de gestión de gimnasios: membresías, cupones, reportes y roles | `Nuxt 4` `Vue 3` `Prisma` `PostgreSQL` `Tailwind` |
 | ⚖️ **OptiJus** | Generación masiva de autos y oficios judiciales con lógica legal compleja | `Electron` `Vue 3` `Node.js` `docx` |
-| 🏪 **[BodegaTech](https://github.com/afperdomo2/bodegatech)** | API REST para operaciones de bodega con arquitectura modular por dominio, RFC 9457 y archivos en S3 | `Java 25` `Spring Boot 4` `PostgreSQL` `AWS S3` `Docker` |
+| 🏪 **[BodegaTech](https://github.com/afperdomo2/bodegatech)** | Plataforma de bodega e inventario: productos, movimientos, dashboard y reportes; usuarios con 4 roles, imágenes en S3 con SQS + Lambda, observabilidad Prometheus/Grafana/Loki y staging en AWS con Terraform (ECS Fargate, RDS, ALB) | `Java 25` `Spring Boot 4` `Angular 21` `Tailwind CSS` `PostgreSQL` `AWS` `Terraform` `Docker` |
 | 🧪 **[DevTest API](https://github.com/afperdomo2/dev-test-api)** | Monorepo fullstack: API en Go, SPA en Vue 3 y app móvil en React Native sobre contratos TypeScript compartidos | `Go` `Gin` `Vue 3` `React Native` `PostgreSQL` `JWT` |
 | 🔨 **[NetSubastasGo](https://github.com/afperdomo2/NetSubastasGo)** | Subastas en tiempo real con pujas por WebSocket y microservicios desacoplados | `Go` `Gin` `gRPC` `Kafka` `PostgreSQL` `Redis` |
-| 🐾 **[MyPets](https://github.com/afperdomo2/my_pets_monorepo)** | Monorepo de gestión de mascotas con API en Go y frontend Vue, integrado con CI | `Go` `Gin` `GORM` `Vue 3` `TypeScript` `GitHub Actions` |
+| 🐾 **[MyPets](https://github.com/afperdomo2/my_pets_monorepo)** | Monorepo de gestión de mascotas: salud preventiva, rutina, medicamentos, peso, citas y gastos; desplegado en AWS con Terraform (ECS Fargate, RDS, CloudFront), Google OAuth y CI/CD | `Go` `Gin` `GORM` `Vue 3` `TypeScript` `PostgreSQL` `AWS` `Terraform` |
 | ⏱️ **[CodeClock](https://github.com/afperdomo2/code_clock_monorepo)** | Seguimiento de tiempo por proyecto; monorepo orquestado con Nx | `Nx` `NestJS` `Vue 3` `Prisma` `PostgreSQL` |
 | 🖥️ **[OpenCode Tray](https://github.com/afperdomo2/opencode-tray)** | App de bandeja multiplataforma que controla OpenCode: servicio, consumo y configuración | `Go` `Wails` `Vue` |
 | 🧰 **[DevStation](https://github.com/afperdomo2/dev-kit-manager)** | Detecta, instala y actualiza herramientas de desarrollo en Windows | `Rust` `Tauri` `React` `TypeScript` |
