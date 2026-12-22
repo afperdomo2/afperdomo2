@@ -195,94 +195,84 @@
 
 ### Backend
 
-<p>
-<img src="https://img.shields.io/badge/Go--FFFFFF?style=social&logo=go&logoColor=00ADD8" alt="Go" width="47" />
-<img src="https://img.shields.io/badge/Java%2017%20%2B%20Spring%20Boot--FFFFFF?style=social&logo=openjdk&logoColor=000000" alt="Java 17 + Spring Boot" width="157" />
-<img src="https://img.shields.io/badge/NestJS--FFFFFF?style=social&logo=nestjs&logoColor=E0234E" alt="NestJS" width="72" />
-<img src="https://img.shields.io/badge/Express--FFFFFF?style=social&logo=express&logoColor=0A0A0A" alt="Express" width="78" />
-<img src="https://img.shields.io/badge/Fastify--FFFFFF?style=social&logo=fastify&logoColor=000000" alt="Fastify" width="69" />
-<img src="https://img.shields.io/badge/Laravel--FFFFFF?style=social&logo=laravel&logoColor=FF2D20" alt="Laravel" width="74" />
-<img src="https://img.shields.io/badge/FastAPI--FFFFFF?style=social&logo=fastapi&logoColor=009688" alt="FastAPI" width="76" />
-<img src="https://img.shields.io/badge/Rust--FFFFFF?style=social&logo=rust&logoColor=000000" alt="Rust" width="58" />
-</p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" title="Go" height="22" />
+<img src="https://img.shields.io/badge/Java%2025-Spring%20Boot-6DB33F?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=ED8B00" alt="Java 25 + Spring Boot" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" title="NestJS" height="22" />
+<img src="https://img.shields.io/badge/Express-444444?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/Fastify-374151?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Rust-444444?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
 
 ### Frontend
 
-<p>
-<img src="https://img.shields.io/badge/Vue%203--FFFFFF?style=social&logo=vuedotjs&logoColor=3DA978" alt="Vue 3" width="63" />
-<img src="https://img.shields.io/badge/Nuxt--FFFFFF?style=social&logo=nuxt&logoColor=00AD67" alt="Nuxt" width="58" />
-<img src="https://img.shields.io/badge/React--FFFFFF?style=social&logo=react&logoColor=05A4CF" alt="React" width="65" />
-<img src="https://img.shields.io/badge/Next.js--FFFFFF?style=social&logo=nextdotjs&logoColor=000000" alt="Next.js" width="72" />
-<img src="https://img.shields.io/badge/Angular--FFFFFF?style=social&logo=angular&logoColor=0F0F11" alt="Angular" width="76" />
-<img src="https://img.shields.io/badge/TypeScript--FFFFFF?style=social&logo=typescript&logoColor=3178C6" alt="TypeScript" width="94" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS--FFFFFF?style=social&logo=tailwindcss&logoColor=05A5C1" alt="Tailwind CSS" width="107" />
-<img src="https://img.shields.io/badge/PrimeVue--FFFFFF?style=social&logo=primevue&logoColor=41B883" alt="PrimeVue" width="87" />
-<img src="https://img.shields.io/badge/Vuetify--FFFFFF?style=social&logo=vuetify&logoColor=1867C0" alt="Vuetify" width="69" />
-<img src="https://img.shields.io/badge/Quasar--FFFFFF?style=social&logo=quasar&logoColor=050A14" alt="Quasar" width="72" />
-</p>
+![Vue 3](https://img.shields.io/badge/Vue%203-41B883?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00A86B?style=for-the-badge&logo=nuxt&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-374151?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PrimeVue](https://img.shields.io/badge/PrimeVue-059669?style=for-the-badge&logo=primevue&logoColor=white)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
+![Quasar](https://img.shields.io/badge/Quasar-374151?style=for-the-badge&logo=quasar&logoColor=white)
 
 ### Móvil y Desktop
 
-<p>
-<img src="https://img.shields.io/badge/Flutter--FFFFFF?style=social&logo=flutter&logoColor=02569B" alt="Flutter" width="69" />
-<img src="https://img.shields.io/badge/Dart--FFFFFF?style=social&logo=dart&logoColor=0175C2" alt="Dart" width="56" />
-<img src="https://img.shields.io/badge/React%20Native%20%28Expo%29--FFFFFF?style=social&logo=expo&logoColor=1C2024" alt="React Native (Expo)" width="144" />
-<img src="https://img.shields.io/badge/Electron--FFFFFF?style=social&logo=electron&logoColor=47848F" alt="Electron" width="78" />
-<img src="https://img.shields.io/badge/Tauri--FFFFFF?style=social&logo=tauri&logoColor=1EA6B4" alt="Tauri" width="61" />
-<img src="https://img.shields.io/badge/Wails--FFFFFF?style=social&logo=wails&logoColor=DF0000" alt="Wails" width="63" />
-</p>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![React Native (Expo)](https://img.shields.io/badge/React%20Native%20%28Expo%29-374151?style=for-the-badge&logo=expo&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-1F2937?style=for-the-badge&logo=tauri&logoColor=24C8D8)
+![Wails](https://img.shields.io/badge/Wails-DF0000?style=for-the-badge&logo=wails&logoColor=white)
 
 ### Bases de datos
 
-<p>
-<img src="https://img.shields.io/badge/PostgreSQL--FFFFFF?style=social&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" width="100" />
-<img src="https://img.shields.io/badge/MySQL--FFFFFF?style=social&logo=mysql&logoColor=4479A1" alt="MySQL" width="72" />
-<img src="https://img.shields.io/badge/MariaDB--FFFFFF?style=social&logo=mariadb&logoColor=003545" alt="MariaDB" width="80" />
-<img src="https://img.shields.io/badge/SQL%20Server--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4NzE3MSIgZD0iTTMgM2g4djhIM3pNMTMgM2g4djhoLTh6TTMgMTNoOHY4SDN6TTEzIDEzaDh2OGgtOHoiLz48L3N2Zz4%3D" alt="SQL Server" width="96" />
-<img src="https://img.shields.io/badge/MongoDB--FFFFFF?style=social&logo=mongodb&logoColor=47A248" alt="MongoDB" width="89" />
-<img src="https://img.shields.io/badge/Redis--FFFFFF?style=social&logo=redis&logoColor=FF4438" alt="Redis" width="63" />
-<img src="https://img.shields.io/badge/Elasticsearch--FFFFFF?style=social&logo=elasticsearch&logoColor=005571" alt="Elasticsearch" width="109" />
-<img src="https://img.shields.io/badge/Prisma--FFFFFF?style=social&logo=prisma&logoColor=2D3748" alt="Prisma" width="72" />
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMgM2g4djhIM3pNMTMgM2g4djhoLTh6TTMgMTNoOHY4SDN6TTEzIDEzaDh2OGgtOHoiLz48L3N2Zz4%3D)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Liquibase](https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white)
 
 ### APIs y mensajería
 
-<p>
-<img src="https://img.shields.io/badge/REST--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDhBMEU0IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMy4yIDMuNCAzLjIgMTQuNiAwIDE4TTEyIDNjLTMuMiAzLjQtMy4yIDE0LjYgMCAxOCIvPjwvc3ZnPg%3D%3D" alt="REST" width="63" />
-<img src="https://img.shields.io/badge/GraphQL--FFFFFF?style=social&logo=graphql&logoColor=E10098" alt="GraphQL" width="83" />
-<img src="https://img.shields.io/badge/%E2%80%8CgRPC--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjEyIiByPSIyLjYiIGZpbGw9IiM4MThDRjgiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjYiIHI9IjIuNiIgZmlsbD0iIzgxOENGOCIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTgiIHI9IjIuNiIgZmlsbD0iIzgxOENGOCIvPjxwYXRoIGQ9Ik03LjQgMTFsOS4yLTRNNy40IDEzbDkuMiA0IiBzdHJva2U9IiM4MThDRjgiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg%3D%3D" alt="gRPC" width="65" />
-<img src="https://img.shields.io/badge/WebSockets--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0M0OEUwNCIgZD0iTTEzIDIgNCAxNGg2bC0xIDggOS0xMmgtNnoiLz48L3N2Zz4%3D" alt="WebSockets" width="102" />
-<img src="https://img.shields.io/badge/Kafka--FFFFFF?style=social&logo=apachekafka&logoColor=231F20" alt="Kafka" width="65" />
-<img src="https://img.shields.io/badge/JWT%20%2F%20OAuth2--FFFFFF?style=social&logo=jsonwebtokens&logoColor=000000" alt="JWT / OAuth2" width="111" />
-<img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI--FFFFFF?style=social&logo=swagger&logoColor=58AA11" alt="Swagger / OpenAPI" width="144" />
-</p>
+![REST](https://img.shields.io/badge/REST-0284C7?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMy4yIDMuNCAzLjIgMTQuNiAwIDE4TTEyIDNjLTMuMiAzLjQtMy4yIDE0LjYgMCAxOCIvPjwvc3ZnPg%3D%3D)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjEyIiByPSIyLjYiIGZpbGw9IiNmZmYiLz48Y2lyY2xlIGN4PSIxOSIgY3k9IjYiIHI9IjIuNiIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTgiIHI9IjIuNiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik03LjQgMTFsOS4yLTRNNy40IDEzbDkuMiA0IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg%3D%3D)
+![WebSockets](https://img.shields.io/badge/WebSockets-4F46E5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEzIDIgNCAxNGg2bC0xIDggOS0xMmgtNnoiLz48L3N2Zz4%3D)
+![Kafka](https://img.shields.io/badge/Kafka-374151?style=for-the-badge&logo=apachekafka&logoColor=white)
+![JWT / OAuth2](https://img.shields.io/badge/JWT%20%2F%20OAuth2-374151?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Swagger / OpenAPI](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-374151?style=for-the-badge&logo=swagger&logoColor=85EA2D)
 
 ### Infraestructura y DevOps
 
-<p>
-<img src="https://img.shields.io/badge/Docker--FFFFFF?style=social&logo=docker&logoColor=2496ED" alt="Docker" width="74" />
-<img src="https://img.shields.io/badge/Docker%20Compose--FFFFFF?style=social&logo=docker&logoColor=2496ED" alt="Docker Compose" width="131" />
-<img src="https://img.shields.io/badge/Kubernetes--FFFFFF?style=social&logo=kubernetes&logoColor=326CE5" alt="Kubernetes" width="98" />
-<img src="https://img.shields.io/badge/Nginx--FFFFFF?style=social&logo=nginx&logoColor=009639" alt="Nginx" width="65" />
-<img src="https://img.shields.io/badge/GitHub%20Actions--FFFFFF?style=social&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" width="118" />
-<img src="https://img.shields.io/badge/Terraform--FFFFFF?style=social&logo=terraform&logoColor=844FBA" alt="Terraform" width="89" />
-<img src="https://img.shields.io/badge/AWS--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Q5ODIwMCIgZD0iTTE4LjUgMThIN2E1IDUgMCAwIDEtLjktOS45MkE2LjUgNi41IDAgMCAxIDE4LjcgOS40IDQuMyA0LjMgMCAwIDEgMTguNSAxOHoiLz48L3N2Zz4%3D" alt="AWS" width="58" />
-<img src="https://img.shields.io/badge/Dokploy--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzYwQTVGQSIgZD0iTTEyIDJsNiA2aC00djdIMTBWOEg2eiIvPjxwYXRoIGZpbGw9IiM2MEE1RkEiIGQ9Ik00IDE4aDE2djNINHoiLz48L3N2Zz4%3D" alt="Dokploy" width="78" />
-<img src="https://img.shields.io/badge/Linux--FFFFFF?style=social&logo=linux&logoColor=BF9003" alt="Linux" width="63" />
-</p>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGOTkwMCIgZD0iTTE4LjUgMThIN2E1IDUgMCAwIDEtLjktOS45MkE2LjUgNi41IDAgMCAxIDE4LjcgOS40IDQuMyA0LjMgMCAwIDEgMTguNSAxOHoiLz48L3N2Zz4%3D)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Dokploy](https://img.shields.io/badge/Dokploy-2563EB?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJsNiA2aC00djdIMTBWOEg2eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik00IDE4aDE2djNINHoiLz48L3N2Zz4%3D)
+![Linux](https://img.shields.io/badge/Linux-1F2937?style=for-the-badge&logo=linux&logoColor=FCC624)
 
 ### IA y productividad
 
-<p>
-<img src="https://img.shields.io/badge/OpenCode--FFFFFF?style=social&logo=opencode&logoColor=000000" alt="OpenCode" width="94" />
-<img src="https://img.shields.io/badge/MCP--FFFFFF?style=social&logo=modelcontextprotocol&logoColor=000000" alt="MCP" width="58" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzlFODVGQyIgZD0iTTEwIDJsMS45IDYuMUwxOCAxMGwtNi4xIDEuOUwxMCAxOGwtMS45LTYuMUwyIDEwbDYuMS0xLjl6Ii8%2BPHBhdGggZmlsbD0iIzlFODVGQyIgZD0iTTE4LjUgMmwuOSAyLjZMMjIgNS41bC0yLjYuOS0uOSAyLjYtLjktMi42TDE1IDUuNWwyLjYtLjl6Ii8%2BPC9zdmc%2B" alt="Prompt Engineering" width="146" />
-<img src="https://img.shields.io/badge/Skills%20para%20agentes--FFFFFF?style=social&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTZBQTkzIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuNSA0YTIgMiAwIDEgMSA0IDB2MUgxOGExIDEgMCAwIDEgMSAxdjQuNWgxYTIgMiAwIDEgMSAwIDRoLTFWMTlhMSAxIDAgMCAxLTEgMWgtNC41di0xYTIgMiAwIDEgMC00IDB2MUg1YTEgMSAwIDAgMS0xLTF2LTQuNWgxYTIgMiAwIDEgMCAwLTRINFY2YTEgMSAwIDAgMSAxLTFoNC41eiIvPjwvc3ZnPg%3D%3D" alt="Skills para agentes" width="140" />
-<img src="https://img.shields.io/badge/GitHub%20Copilot--FFFFFF?style=social&logo=githubcopilot&logoColor=000000" alt="GitHub Copilot" width="116" />
-<img src="https://img.shields.io/badge/Git--FFFFFF?style=social&logo=git&logoColor=F03C2E" alt="Git" width="47" />
-<img src="https://img.shields.io/badge/Scrum%20%2F%20Kanban--FFFFFF?style=social&logo=scrumalliance&logoColor=009FDA" alt="Scrum / Kanban" width="124" />
-<img src="https://img.shields.io/badge/Jira--FFFFFF?style=social&logo=jira&logoColor=0052CC" alt="Jira" width="52" />
-</p>
+![OpenCode](https://img.shields.io/badge/OpenCode-374151?style=for-the-badge&logo=opencode&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-374151?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEwIDJsMS45IDYuMUwxOCAxMGwtNi4xIDEuOUwxMCAxOGwtMS45LTYuMUwyIDEwbDYuMS0xLjl6Ii8%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE4LjUgMmwuOSAyLjZMMjIgNS41bC0yLjYuOS0uOSAyLjYtLjktMi42TDE1IDUuNWwyLjYtLjl6Ii8%2BPC9zdmc%2B)
+![Skills para agentes](https://img.shields.io/badge/Skills%20para%20agentes-0D9488?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuNSA0YTIgMiAwIDEgMSA0IDB2MUgxOGExIDEgMCAwIDEgMSAxdjQuNWgxYTIgMiAwIDEgMSAwIDRoLTFWMTlhMSAxIDAgMCAxLTEgMWgtNC41di0xYTIgMiAwIDEgMC00IDB2MUg1YTEgMSAwIDAgMS0xLTF2LTQuNWgxYTIgMiAwIDEgMCAwLTRINFY2YTEgMSAwIDAgMSAxLTFoNC41eiIvPjwvc3ZnPg%3D%3D)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-374151?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F03C2E?style=for-the-badge&logo=git&logoColor=white)
+![Scrum / Kanban](https://img.shields.io/badge/Scrum%20%2F%20Kanban-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ## 🚀 Proyectos
 
