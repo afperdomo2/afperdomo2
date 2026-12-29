@@ -278,22 +278,23 @@
 
 | Project | What it showcases | Stack |
 | :--- | :--- | :--- |
+| 🏪 **[BodegaTech](https://github.com/afperdomo2/bodegatech)** | Warehouse and inventory platform: products, movements, dashboard and reports; 4-role users, S3 image pipeline with SQS + Lambda, Prometheus/Grafana/Loki observability and staging on AWS with Terraform (ECS Fargate, RDS, ALB) | `Java 25` `Spring Boot 4` `Angular 21` `Tailwind CSS` `PostgreSQL` `AWS` `Terraform` `Docker` |
 | 🎟️ **[Vento App](https://github.com/afperdomo2/vento_app_monorepo)** | Event ticketing platform with 4 microservices, a **Kafka choreographed Saga** and end-to-end observability | `Java 25` `Spring Boot 3.5` `Kafka` `Redis` `Elasticsearch` `Keycloak` `Angular 21` |
+| 🐾 **[MyPets](https://github.com/afperdomo2/my_pets_monorepo)** | Pet care monorepo: preventive health, routine, medications, weight, appointments and expenses; deployed on AWS with Terraform (ECS Fargate, RDS, CloudFront), Google OAuth and CI/CD | `Go` `Gin` `GORM` `Vue 3` `TypeScript` `PostgreSQL` `AWS` `Terraform` |
+| 🧪 **[DevTest API](https://github.com/afperdomo2/dev-test-api)** | Fullstack monorepo: Go API, Vue 3 SPA and React Native app sharing TypeScript contracts | `Go` `Gin` `Vue 3` `React Native` `PostgreSQL` `JWT` |
 | 🏋️ **GymFlow** | Gym management SaaS: memberships, coupons, reports and roles | `Nuxt 4` `Vue 3` `Prisma` `PostgreSQL` `Tailwind` |
 | ⚖️ **OptiJus** | Bulk generation of judicial rulings and official letters with complex legal logic | `Electron` `Vue 3` `Node.js` `docx` |
-| 🏪 **[BodegaTech](https://github.com/afperdomo2/bodegatech)** | Warehouse and inventory platform: products, movements, dashboard and reports; 4-role users, S3 image pipeline with SQS + Lambda, Prometheus/Grafana/Loki observability and staging on AWS with Terraform (ECS Fargate, RDS, ALB) | `Java 25` `Spring Boot 4` `Angular 21` `Tailwind CSS` `PostgreSQL` `AWS` `Terraform` `Docker` |
-| 🧪 **[DevTest API](https://github.com/afperdomo2/dev-test-api)** | Fullstack monorepo: Go API, Vue 3 SPA and React Native app sharing TypeScript contracts | `Go` `Gin` `Vue 3` `React Native` `PostgreSQL` `JWT` |
-| 🔨 **[NetSubastasGo](https://github.com/afperdomo2/NetSubastasGo)** | Real-time auction system with WebSocket bidding and decoupled microservices | `Go` `Gin` `gRPC` `Kafka` `PostgreSQL` `Redis` |
-| 🐾 **[MyPets](https://github.com/afperdomo2/my_pets_monorepo)** | Pet care monorepo: preventive health, routine, medications, weight, appointments and expenses; deployed on AWS with Terraform (ECS Fargate, RDS, CloudFront), Google OAuth and CI/CD | `Go` `Gin` `GORM` `Vue 3` `TypeScript` `PostgreSQL` `AWS` `Terraform` |
+| 📱 **[DevJobs](https://github.com/afperdomo2/devjobs)** | Job application tracker with a metrics dashboard and a serverless backend | `Flutter` `Dart` `Google Apps Script` |
+| 🚗 **[MotorCheck](https://github.com/afperdomo2/motorcheck)** | Local-first vehicle maintenance: cars, per-item costs, reminders and documents | `Flutter` `Dart` `SQLite` |
+| 💼 **Buscar Trabajo IA** | Job search pipeline in Python: portal scraping, local SQLite tracker with a web UI, match scoring and a tailored CV per posting | `Python` `SQLite` `JavaScript` `Web Scraping` `Google Apps Script` `MCP` |
+| 💸 **Parti Gasto** | Shared expenses with a settlement algorithm that minimizes transfers | `Flutter` `Riverpod` `SQLite` `GoRouter` |
+| 🪟 **[Sidedock](https://github.com/afperdomo2/sidedock)** | Floating bar for GNOME Shell 50 on Wayland: MPRIS player, system volume, usage (CPU/RAM/SWAP/disk), Docker, TCP ports, OpenCode Go, Pomodoro and weather | `JavaScript` `GJS` `GNOME Shell 50` `GSettings` `Docker API` |
 | ⏱️ **[CodeClock](https://github.com/afperdomo2/code_clock_monorepo)** | Per-project time tracking; monorepo orchestrated with Nx | `Nx` `NestJS` `Vue 3` `Prisma` `PostgreSQL` |
 | 🖥️ **[OpenCode Tray](https://github.com/afperdomo2/opencode-tray)** | Cross-platform tray app that controls OpenCode: service, usage and configuration | `Go` `Wails` `Vue` |
+| 🔨 **[NetSubastasGo](https://github.com/afperdomo2/NetSubastasGo)** | Real-time auction system with WebSocket bidding and decoupled microservices | `Go` `Gin` `gRPC` `Kafka` `PostgreSQL` `Redis` |
 | 🧰 **[DevStation](https://github.com/afperdomo2/dev-kit-manager)** | Detects, installs and updates development tools on Windows | `Rust` `Tauri` `React` `TypeScript` |
-| 📱 **[DevJobs](https://github.com/afperdomo2/devjobs)** | Job application tracker with a metrics dashboard and a serverless backend | `Flutter` `Dart` `Google Apps Script` |
 | 💪 **[FitTrackPro](https://github.com/afperdomo2/FitTrackProV2)** | Fitness tracking monorepo with web and mobile apps on the same backend | `Next.js 16` `React 19` `Expo` `Supabase` |
-| 🚗 **[MotorCheck](https://github.com/afperdomo2/motorcheck)** | Local-first vehicle maintenance: cars, per-item costs, reminders and documents | `Flutter` `Dart` `SQLite` |
 | 🎥 **[Platzi Cinema Mode](https://github.com/afperdomo2/platzi-cinema-chrome-extension)** | Published Chrome Web Store extension that turns the Platzi player into cinema mode | `JavaScript` `CSS` `Chrome Extensions` |
-| 💸 **Parti Gasto** | Shared expenses with a settlement algorithm that minimizes transfers | `Flutter` `Riverpod` `SQLite` `GoRouter` |
-| 💼 **Buscar Trabajo IA** | Job search pipeline in Python: portal scraping, local SQLite tracker with a web UI, match scoring and a tailored CV per posting | `Python` `SQLite` `JavaScript` `Web Scraping` `Google Apps Script` `MCP` |
 
 > 🔒 Projects **without a link** are private codebases; screenshots and technical details are available at **[portfolio.alvarado0925.workers.dev](https://portfolio.alvarado0925.workers.dev/)**.
 
